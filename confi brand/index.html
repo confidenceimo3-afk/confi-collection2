@@ -1,0 +1,1608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CONFI COLLECTION PARIS — Haute Mode &amp; Luxury Lifestyle</title>
+  <meta name="description" content="Discover CONFI COLLECTION PARIS — premier haute couture, footwear, luxury leather bags, fine jewellery, and lifestyle accessories." />
+  
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  
+  <!-- Official Paystack Inline SDK -->
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+
+  <!-- A. PROMOTIONAL ANNOUNCEMENT BAR -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="announcement-content">
+      <span class="announcement-badge">PARIS ATELIER</span>
+      <p class="announcement-text">
+        COMPLIMENTARY WHITE-GLOVE DELIVERY ON ORDERS OVER ₦150,000 &bull; PRIVATE CLIENT APPOINTMENTS AVAILABLE &bull; AUTUMN-WINTER 2025
+      </p>
+      <span class="announcement-cur">CURRENCY: <strong>NGN (₦)</strong></span>
+    </div>
+    <button class="announcement-close" id="announcementCloseBtn" aria-label="Dismiss Announcement">&times;</button>
+  </div>
+
+  <!-- 1. STICKY HEADER & NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <!-- Left Navigation Links with Mega Menu Triggers -->
+      <nav class="nav-left" aria-label="Main Navigation">
+        <a href="#home" class="nav-link" data-route="home">HOME</a>
+        <span class="nav-sep">|</span>
+        <a href="#shop" class="nav-link" data-route="shop">SHOP</a>
+        <span class="nav-sep">|</span>
+        
+        <!-- Women Mega Menu Trigger -->
+        <div class="nav-item-dropdown" data-mega="women">
+          <a href="#shop" class="nav-link" data-category="Women's Fashion">WOMEN</a>
+          <div class="mega-menu" id="megaMenuWomen">
+            <div class="mega-menu-inner">
+              <div class="mega-col">
+                <h4 class="mega-heading">READY-TO-WEAR</h4>
+                <ul class="mega-list">
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Dresses">Dresses &amp; Gowns</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Tops and blouses">Tops &amp; Silk Blouses</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="T-shirts">Embroidered T-Shirts</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Jackets">Tailored Jackets &amp; Blazers</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Sweaters">Cashmere Sweaters</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Hoodies">Atelier Hoodies</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">BOTTOMS &amp; FORMAL</h4>
+                <ul class="mega-list">
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Trousers">Tailored Trousers</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Jeans">Designer Denim Jeans</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Skirts">Pleated Skirts</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Formal outfits">Runway Formal Outfits</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Casual outfits">Effortless Casual Outfits</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Traditional clothing">Confi Heritage &amp; Traditional</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">LOUNGE &amp; INTIMATES</h4>
+                <ul class="mega-list">
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Nightwear">Silk Nightwear &amp; Robes</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Underwear">Lace Underwear &amp; Bralettes</a></li>
+                  <li><a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Activewear">Sculpting Activewear</a></li>
+                  <li><a href="#shop" data-filter-sale="true" class="mega-highlight">Autumn-Winter Sale (-25%)</a></li>
+                </ul>
+              </div>
+              <div class="mega-col mega-featured-card">
+                <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=400&q=80" alt="Women Evening Wear" />
+                <span class="mega-card-caption">CAPUCINES EVENINGWEAR</span>
+                <a href="#shop" data-filter-cat="Women's Fashion" class="mega-card-cta">EXPLORE WOMEN &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Men Mega Menu Trigger -->
+        <div class="nav-item-dropdown" data-mega="men">
+          <a href="#shop" class="nav-link" data-category="Men's Fashion">MEN</a>
+          <div class="mega-menu" id="megaMenuMen">
+            <div class="mega-menu-inner">
+              <div class="mega-col">
+                <h4 class="mega-heading">TAILORING &amp; SHIRTS</h4>
+                <ul class="mega-list">
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Suits">Bespoke Suits &amp; Tuxedos</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Shirts">Poplin &amp; Silk Shirts</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Polo shirts">Cashmere Knit Polo Shirts</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="T-shirts">Mercerized Cotton T-Shirts</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Jackets">Leather &amp; Suede Jackets</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">PANTS &amp; NATIVE</h4>
+                <ul class="mega-list">
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Trousers">Pleated Dress Trousers</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Jeans">Selvedge Denim Jeans</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Shorts">Tailored Linen Shorts</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Traditional clothing">Sartorial Traditional Attire</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Native wear">Hand-Embroidered Native Wear</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">KNITWEAR &amp; SPORT</h4>
+                <ul class="mega-list">
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Sweaters">Merino &amp; Cashmere Sweaters</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Hoodies">French Terry Hoodies</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Sportswear">Confi Sport Performance</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Underwear">Egyptian Cotton Underwear</a></li>
+                  <li><a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Casual outfits">Weekend Casual Ensembles</a></li>
+                </ul>
+              </div>
+              <div class="mega-col mega-featured-card">
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=400&q=80" alt="Men's Tailoring" />
+                <span class="mega-card-caption">CONFI SARTORIAL</span>
+                <a href="#shop" data-filter-cat="Men's Fashion" class="mega-card-cta">EXPLORE MEN &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shoes Nav Link -->
+        <a href="#shop" class="nav-link" data-category="Shoes &amp; Footwear">SHOES</a>
+        <span class="nav-sep">|</span>
+
+        <!-- Bags Nav Link -->
+        <a href="#shop" class="nav-link" data-category="Bags &amp; Luggage">BAGS</a>
+        <span class="nav-sep">|</span>
+
+        <!-- Accessories Nav Link -->
+        <a href="#shop" class="nav-link" data-category="Fashion Accessories">ACCESSORIES</a>
+        <span class="nav-sep">|</span>
+
+        <!-- Sale Link -->
+        <a href="#shop" class="nav-link nav-sale-link" data-sale="true">SALE</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Center Brand Logo -->
+      <a href="#home" class="brand-logo" data-route="home" aria-label="CONFI COLLECTION PARIS">
+        <span class="brand-main">CONFI COLLECTION</span>
+        <span class="brand-sub">PARIS</span>
+      </a>
+
+      <!-- Right Header Actions -->
+      <div class="nav-right">
+        <!-- Live Search Button -->
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Open Product Search">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.65" y1="16.65" x2="21" y2="21"></line>
+          </svg>
+        </button>
+
+        <!-- Customer Account Button -->
+        <button class="icon-btn" id="accountToggleBtn" aria-label="Customer Account">
+          <svg viewBox="0 0 24 24">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <!-- Wishlist Button with Live Counter -->
+        <button class="icon-btn" id="wishlistToggleBtn" aria-label="Maison Wishlist">
+          <svg viewBox="0 0 24 24">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="cart-badge" id="wishlistCount">0</span>
+        </button>
+
+        <!-- Shopping Cart Button with Live Counter -->
+        <button class="icon-btn" id="cartToggleBtn" aria-label="Shopping Bag">
+          <svg viewBox="0 0 24 24">
+            <path d="M6 7h12l1 13H5L6 7z"></path>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <div class="mobile-drawer-header">
+        <span class="brand-sub">MAISON CONFI PARIS</span>
+        <button class="mobile-drawer-close" id="mobileNavCloseBtn">&times;</button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="#home" class="mobile-nav-link" data-route="home">Home</a>
+        <a href="#shop" class="mobile-nav-link" data-route="shop">Full Catalogue (365 Creations)</a>
+        <div class="mobile-acc-group">
+          <button class="mobile-acc-title">Women's Fashion <span>+</span></button>
+          <div class="mobile-acc-content">
+            <a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Dresses">Dresses</a>
+            <a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Tops and blouses">Tops &amp; Blouses</a>
+            <a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Jeans">Jeans &amp; Trousers</a>
+            <a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Jackets">Jackets &amp; Coats</a>
+            <a href="#shop" data-filter-cat="Women's Fashion" data-filter-sub="Activewear">Activewear</a>
+            <a href="#shop" data-filter-cat="Women's Fashion">View All Women</a>
+          </div>
+        </div>
+        <div class="mobile-acc-group">
+          <button class="mobile-acc-title">Men's Fashion <span>+</span></button>
+          <div class="mobile-acc-content">
+            <a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Suits">Suits &amp; Blazers</a>
+            <a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Shirts">Shirts &amp; Polos</a>
+            <a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Trousers">Trousers &amp; Jeans</a>
+            <a href="#shop" data-filter-cat="Men's Fashion" data-filter-sub="Traditional clothing">Traditional &amp; Native</a>
+            <a href="#shop" data-filter-cat="Men's Fashion">View All Men</a>
+          </div>
+        </div>
+        <a href="#shop" class="mobile-nav-link" data-category="Shoes &amp; Footwear">Shoes &amp; Footwear</a>
+        <a href="#shop" class="mobile-nav-link" data-category="Bags &amp; Luggage">Bags &amp; Luggage</a>
+        <a href="#shop" class="mobile-nav-link" data-category="Watches &amp; Jewellery">Watches &amp; Jewellery</a>
+        <a href="#shop" class="mobile-nav-link" data-category="Fashion Accessories">Fashion Accessories</a>
+        <a href="#shop" class="mobile-nav-link" data-category="Beauty &amp; Personal Accessories">Beauty &amp; Perfumes</a>
+        <a href="#shop" class="mobile-nav-link nav-sale-link" data-sale="true">Special Offers &amp; Sale</a>
+        <hr class="mobile-drawer-hr" />
+        <a href="#account" class="mobile-nav-link" data-route="account">My Client Account</a>
+        <a href="#wishlist" class="mobile-nav-link" data-route="wishlist">My Wishlist</a>
+        <a href="#cart" class="mobile-nav-link" data-route="cart">Shopping Bag</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- SEARCH OVERLAY & AUTOCOMPLETE ENGINE -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-box">
+      <div class="search-input-wrap">
+        <svg class="search-icon-inside" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.65" y1="16.65" x2="21" y2="21"></line>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Search creations, silk gowns, horizon trunks, sneakers, diamond rings..." autocomplete="off" />
+        <button class="search-clear-btn" id="searchClearBtn" aria-label="Clear Search">&times;</button>
+      </div>
+      <button class="search-close" id="searchCloseBtn" aria-label="Close Search">&times;</button>
+    </div>
+    
+    <div class="search-body">
+      <!-- Search History / Recent Queries -->
+      <div class="search-recent-box" id="searchRecentBox">
+        <span class="search-section-label">RECENT SEARCHES</span>
+        <div class="search-history-chips" id="searchHistoryChips">
+          <button class="chip-btn" data-search-term="Evening Gown">Evening Gown</button>
+          <button class="chip-btn" data-search-term="Horizon Luggage">Horizon Luggage</button>
+          <button class="chip-btn" data-search-term="Sneakers">Sneakers</button>
+          <button class="chip-btn" data-search-term="Chronograph">Chronograph</button>
+          <button class="chip-btn" data-search-term="Silk Blouse">Silk Blouse</button>
+          <button class="chip-btn" data-search-term="Leather Belt">Leather Belt</button>
+        </div>
+      </div>
+
+      <!-- Live Suggestions Dropdown List -->
+      <div class="search-suggestions-container" id="searchSuggestionsBox"></div>
+    </div>
+  </div>
+
+  <!-- MAIN APP VIEWS CONTAINER -->
+  <main id="appMain">
+
+    <!-- ========================================================
+         VIEW 1: HOMEPAGE (Sections A through P)
+         ======================================================== -->
+    <div id="homeViewContainer">
+
+      <!-- B. HERO SECTION -->
+      <section class="hero" id="hero">
+        <div class="hero-bg-wrap">
+          <img
+            id="heroBgImg"
+            class="hero-bg-img"
+            src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=2000&q=85"
+            alt="Haute couture luxury Parisian boutique garments"
+          />
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+          <span class="hero-label hero-anim" style="animation-delay: 0.15s;">HAUTE COUTURE &bull; PARIS ATELIER</span>
+          <h1 class="hero-title hero-anim" style="animation-delay: 0.35s;">The Art of Fashion<br>&amp; Timeless Elegance</h1>
+          <p class="hero-subtext hero-anim" style="animation-delay: 0.55s;">
+            Explore over 360 curated runway creations. Hand-finished mulberry silks, bespoke tailoring, artisanal leather goods, and fine horlogerie.
+          </p>
+          <div class="hero-buttons hero-anim" style="animation-delay: 0.75s;">
+            <a href="#shop" class="btn-black-filled" data-route="shop">SHOP ALL CREATIONS</a>
+            <a href="#universes" class="btn-white-outline">THE UNIVERSES</a>
+          </div>
+        </div>
+
+        <div class="hero-stats-bar hero-anim" style="animation-delay: 0.95s;">
+          <span>MAISON FOUNDED IN PARIS</span>
+          <span class="stat-divider">|</span>
+          <span>365+ AUTHENTIC CREATIONS</span>
+          <span class="stat-divider">|</span>
+          <span>PAYSTACK SECURE CHECKOUT &bull; NGN</span>
+        </div>
+      </section>
+
+      <!-- C. FEATURED SHOPPING CATEGORIES (UNIVERSES) -->
+      <section class="section-block" id="universes">
+        <div class="section-header reveal">
+          <span class="section-kicker">ICONIC UNIVERSES</span>
+          <h2 class="section-title">Explore by Category</h2>
+          <p class="section-subtext">
+            Immerse yourself in our distinct ateliers, each dedicated to artisanal mastery and Parisian aesthetics.
+          </p>
+        </div>
+
+        <div class="worlds-grid">
+          <!-- Women -->
+          <article class="world-card reveal" data-filter-target="Women's Fashion">
+            <div class="world-img-wrap">
+              <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=85" alt="Women's Fashion" loading="lazy" />
+            </div>
+            <div class="world-body">
+              <h3 class="world-title">Women's Fashion</h3>
+              <p class="world-desc">Evening gowns, silk blouses &amp; tailoring</p>
+              <span class="world-cta">DISCOVER COLLECTION &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Men -->
+          <article class="world-card reveal" data-filter-target="Men's Fashion">
+            <div class="world-img-wrap">
+              <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=85" alt="Men's Fashion" loading="lazy" />
+            </div>
+            <div class="world-body">
+              <h3 class="world-title">Men's Fashion</h3>
+              <p class="world-desc">Sartorial suits, shirts &amp; native wear</p>
+              <span class="world-cta">DISCOVER COLLECTION &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Shoes -->
+          <article class="world-card reveal" data-filter-target="Shoes &amp; Footwear">
+            <div class="world-img-wrap">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Shoes &amp; Footwear" loading="lazy" />
+            </div>
+            <div class="world-body">
+              <h3 class="world-title">Shoes &amp; Footwear</h3>
+              <p class="world-desc">Italian leather loafers, sneakers &amp; heels</p>
+              <span class="world-cta">DISCOVER COLLECTION &rarr;</span>
+            </div>
+          </article>
+
+          <!-- Bags -->
+          <article class="world-card reveal" data-filter-target="Bags &amp; Luggage">
+            <div class="world-img-wrap">
+              <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85" alt="Bags &amp; Luggage" loading="lazy" />
+            </div>
+            <div class="world-body">
+              <h3 class="world-title">Bags &amp; Luggage</h3>
+              <p class="world-desc">Capucines totes, luggage &amp; clutches</p>
+              <span class="world-cta">DISCOVER COLLECTION &rarr;</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- D. WOMEN'S LATEST COLLECTION -->
+      <section class="section-block bg-white-block">
+        <div class="section-header reveal">
+          <div class="header-split-row">
+            <div>
+              <span class="section-kicker">FEMME &bull; COLLECTION PRIVÉE</span>
+              <h2 class="section-title">Women's Latest Collection</h2>
+              <p class="section-subtext">Sculptural silhouettes, fluid silks, and bespoke evening wear.</p>
+            </div>
+            <button class="btn-text-link" data-filter-cat="Women's Fashion">VIEW ALL WOMEN (53) &rarr;</button>
+          </div>
+        </div>
+        <div class="products-grid" id="womensLatestGrid"></div>
+      </section>
+
+      <!-- E. MEN'S LATEST COLLECTION -->
+      <section class="section-block">
+        <div class="section-header reveal">
+          <div class="header-split-row">
+            <div>
+              <span class="section-kicker">HOMME &bull; CONFI SARTORIAL</span>
+              <h2 class="section-title">Men's Latest Collection</h2>
+              <p class="section-subtext">Uncompromising craftsmanship, bespoke tailoring, and heritage native attire.</p>
+            </div>
+            <button class="btn-text-link" data-filter-cat="Men's Fashion">VIEW ALL MEN (52) &rarr;</button>
+          </div>
+        </div>
+        <div class="products-grid" id="mensLatestGrid"></div>
+      </section>
+
+      <!-- F. TRENDING SNEAKERS & FOOTWEAR -->
+      <section class="section-block bg-white-block">
+        <div class="section-header reveal">
+          <div class="header-split-row">
+            <div>
+              <span class="section-kicker">SOULIERS &bull; FOOTWEAR ATELIER</span>
+              <h2 class="section-title">Trending Sneakers &amp; Footwear</h2>
+              <p class="section-subtext">Handcrafted in Tuscany with Goodyear-welted soles and runway sneaker innovations.</p>
+            </div>
+            <button class="btn-text-link" data-filter-cat="Shoes &amp; Footwear">VIEW ALL FOOTWEAR (52) &rarr;</button>
+          </div>
+        </div>
+        <div class="products-grid" id="footwearGrid"></div>
+      </section>
+
+      <!-- G. PREMIUM BAGS & ACCESSORIES -->
+      <section class="section-block">
+        <div class="section-header reveal">
+          <div class="header-split-row">
+            <div>
+              <span class="section-kicker">MAROQUINERIE &bull; LEATHER GOODS</span>
+              <h2 class="section-title">Premium Bags &amp; Accessories</h2>
+              <p class="section-subtext">Iconic Taurillon leather bags, Horizon travel luggage, and silk carrés.</p>
+            </div>
+            <button class="btn-text-link" data-filter-cat="Bags &amp; Luggage">VIEW ALL BAGS (52) &rarr;</button>
+          </div>
+        </div>
+        <div class="products-grid" id="bagsGrid"></div>
+      </section>
+
+      <!-- H. NEW ARRIVALS -->
+      <section class="section-block bg-white-block" id="newArrivalsSection">
+        <div class="section-header reveal">
+          <div class="header-split-row">
+            <div>
+              <span class="section-kicker">PARIS FASHION WEEK</span>
+              <h2 class="section-title">New Arrivals</h2>
+              <p class="section-subtext">Fresh from our Parisian ateliers for the discerning collector.</p>
+            </div>
+            <button class="btn-text-link" data-sort-target="new">VIEW ALL NEW ARRIVALS &rarr;</button>
+          </div>
+        </div>
+        <div class="products-grid" id="newArrivalsGrid"></div>
+      </section>
+
+      <!-- I. BEST SELLERS -->
+      <section class="section-block">
+        <div class="section-header reveal">
+          <div class="header-split-row">
+            <div>
+              <span class="section-kicker">MAISON ICONS</span>
+              <h2 class="section-title">Best Sellers</h2>
+              <p class="section-subtext">The most coveted silhouettes, universally praised for poise and longevity.</p>
+            </div>
+            <button class="btn-text-link" data-sort-target="bestseller">VIEW BEST SELLERS &rarr;</button>
+          </div>
+        </div>
+        <div class="products-grid" id="bestSellersGrid"></div>
+      </section>
+
+      <!-- J & K. SEASONAL COLLECTION SPOTLIGHT (L'HIVER PRIVÉ) -->
+      <section class="seasonal-banner-section">
+        <div class="seasonal-inner">
+          <div class="seasonal-content reveal">
+            <span class="seasonal-kicker">AUTUMN-WINTER 2025</span>
+            <h2 class="seasonal-title">L'Hiver Privé Collection</h2>
+            <p class="seasonal-desc">
+              Immerse yourself in heavy cashmere overcoats, hand-tailored double-breasted suits, and shearling bags built to endure the colder months with poise.
+            </p>
+            <div class="seasonal-ctas">
+              <button class="btn-gold-filled" data-route="shop">EXPLORE SEASONAL CAPSULE</button>
+              <button class="btn-white-outline" data-filter-sale="true">DISCOVER SALE OFFERS</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- L. SPECIAL OFFERS & DISCOUNTED PRODUCTS -->
+      <section class="section-block bg-white-block" id="saleSection">
+        <div class="section-header reveal">
+          <div class="header-split-row">
+            <div>
+              <span class="section-kicker">PRIVILEGE ADVANTAGE</span>
+              <h2 class="section-title">Special Offers &amp; Sale</h2>
+              <p class="section-subtext">Enjoy exclusive maison discounts up to 35% on select couture creations.</p>
+            </div>
+            <button class="btn-text-link" data-filter-sale="true">VIEW ALL SALE ITEMS &rarr;</button>
+          </div>
+        </div>
+        <div class="products-grid" id="saleGrid"></div>
+      </section>
+
+      <!-- M. FEATURED BRANDS & ATELIERS -->
+      <section class="section-block brands-section">
+        <div class="section-header reveal">
+          <span class="section-kicker">ATELIERS DE CRÉATION</span>
+          <h2 class="section-title">Featured Maison Ateliers</h2>
+        </div>
+        <div class="brands-grid reveal">
+          <div class="brand-item" data-filter-brand="Maison Confi Paris">
+            <h4>Maison Confi Paris</h4>
+            <p>Haute Couture &amp; Ready-to-Wear</p>
+          </div>
+          <div class="brand-item" data-filter-brand="Confi Sartorial">
+            <h4>Confi Sartorial</h4>
+            <p>Bespoke Tailoring &amp; Fine Shirting</p>
+          </div>
+          <div class="brand-item" data-filter-brand="Confi Maroquinerie">
+            <h4>Confi Maroquinerie</h4>
+            <p>Master Leathercraft &amp; Trunks</p>
+          </div>
+          <div class="brand-item" data-filter-brand="Confi Joaillerie">
+            <h4>Confi Joaillerie</h4>
+            <p>High Horlogerie &amp; Diamonds</p>
+          </div>
+          <div class="brand-item" data-filter-brand="Confi Beauté">
+            <h4>Confi Beauté</h4>
+            <p>Haute Parfumerie &amp; Skincare</p>
+          </div>
+          <div class="brand-item" data-filter-brand="Confi Heritage">
+            <h4>Confi Heritage</h4>
+            <p>Traditional &amp; Native Couture</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- N. CUSTOMER TESTIMONIALS -->
+      <section class="section-block testimonials-section bg-white-block">
+        <div class="section-header reveal">
+          <span class="section-kicker">VOIX DE LA MAISON</span>
+          <h2 class="section-title">Client Testimonials</h2>
+        </div>
+        <div class="testimonials-grid reveal">
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">
+              "The Capucines evening gown arrived in pristine condition within 36 hours. The silk drape and Parisian craftsmanship are beyond exceptional."
+            </p>
+            <div class="test-client">
+              <strong>Geneviève L.</strong>
+              <span>Victoria Island, Lagos &bull; Verified Client</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">
+              "The bespoke wool suit fits with imperial accuracy. The Paystack checkout was completely seamless and transparent in Naira."
+            </p>
+            <div class="test-client">
+              <strong>Chukwuma O.</strong>
+              <span>Ikoyi, Lagos &bull; Verified Client</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="test-stars">★★★★★</div>
+            <p class="test-quote">
+              "Confi Maroquinerie leather bags rival the highest European luxury fashion houses. Truly world-class finish and packaging."
+            </p>
+            <div class="test-client">
+              <strong>Amina K.</strong>
+              <span>Abuja FCT &bull; Verified Client</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLIENT SERVICES & ART OF GIFTING -->
+      <section class="services-section" id="services">
+        <div class="section-header reveal">
+          <span class="section-kicker">SAVOIR-SERVICE</span>
+          <h2 class="section-title">Maison Client Services</h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-box reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="8" width="18" height="13"></rect>
+                <path d="M12 8v13"></path>
+                <path d="M3 12h18"></path>
+                <path d="M12 8H7.5a2.5 2.5 0 1 1 0-5C11 3 12 8 12 8z"></path>
+                <path d="M12 8h4.5a2.5 2.5 0 1 0 0-5C13 3 12 8 12 8z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">The Art of Gifting</h3>
+            <p class="service-desc">
+              Every creation is enveloped in our signature presentation box tied with embossed gold satin ribbons.
+            </p>
+          </div>
+
+          <div class="service-box reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Bespoke Hot Stamping</h3>
+            <p class="service-desc">
+              Personalize leather travel goods and wallets with hand-painted gold initials at our Paris atelier.
+            </p>
+          </div>
+
+          <div class="service-box reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M5 18H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h11v12"></path>
+                <path d="M14 9h4l4 4v4a1 1 0 0 1-1 1h-2"></path>
+                <circle cx="7.5" cy="18.5" r="2.5"></circle>
+                <circle cx="17.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3 class="service-title">Diplomatic White-Glove Transit</h3>
+            <p class="service-desc">
+              Complimentary insured express delivery on orders over ₦150,000 with real-time DHL tracking.
+            </p>
+          </div>
+
+          <div class="service-box reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Private Client Concierge</h3>
+            <p class="service-desc">
+              Our master stylists in Paris and Lagos are available 24/7 for appointments and bespoke orders.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- O. NEWSLETTER SUBSCRIPTION -->
+      <section class="subscribe-section" id="subscribe">
+        <div class="subscribe-inner reveal">
+          <span class="subscribe-kicker">REGISTRE PRIVÉ</span>
+          <h2 class="subscribe-title">Join the Private World of Maison Confi</h2>
+          <p class="subscribe-text">
+            Receive private invitations to runway previews, seasonal collection unveilings, and limited-edition releases.
+          </p>
+          <form class="subscribe-form" id="subscribeForm" novalidate>
+            <input
+              type="email"
+              id="subscribeEmail"
+              class="subscribe-input"
+              placeholder="Enter your email address"
+              aria-label="Enter your email address"
+              required
+            />
+            <button type="submit" class="subscribe-btn">SUBSCRIBE</button>
+          </form>
+          <div class="subscribe-feedback" id="subscribeFeedback" role="status"></div>
+        </div>
+      </section>
+
+    </div><!-- /#homeViewContainer -->
+
+
+    <!-- ========================================================
+         VIEW 2: DEDICATED SHOP CATALOGUE VIEW
+         ======================================================== -->
+    <div id="shopViewContainer" style="display: none;">
+      <div class="shop-header-banner">
+        <div class="shop-header-inner">
+          <span class="shop-kicker">HAUTE COLLECTION</span>
+          <h1 class="shop-main-title">All Creations</h1>
+          <p class="shop-desc">
+            Explore 365 authentic luxury creations crafted across our Paris ateliers.
+          </p>
+        </div>
+      </div>
+
+      <div class="shop-container">
+        <!-- Sidebar Filters -->
+        <aside class="shop-sidebar" id="shopSidebar">
+          <div class="sidebar-head">
+            <h3>FILTERS</h3>
+            <button class="btn-clear-filters" id="sidebarResetFiltersBtn">Reset All</button>
+          </div>
+
+          <!-- Category Filter -->
+          <div class="filter-group">
+            <label class="filter-label">CATEGORY</label>
+            <select class="filter-select" id="catalogCategoryFilter">
+              <option value="ALL">All Categories (365)</option>
+              <option value="Women's Fashion">Women's Fashion (53)</option>
+              <option value="Men's Fashion">Men's Fashion (52)</option>
+              <option value="Shoes &amp; Footwear">Shoes &amp; Footwear (52)</option>
+              <option value="Bags &amp; Luggage">Bags &amp; Luggage (52)</option>
+              <option value="Watches &amp; Jewellery">Watches &amp; Jewellery (52)</option>
+              <option value="Fashion Accessories">Fashion Accessories (52)</option>
+              <option value="Beauty &amp; Personal Accessories">Beauty &amp; Accessories (52)</option>
+            </select>
+          </div>
+
+          <!-- Price Range Slider -->
+          <div class="filter-group">
+            <div class="price-label-row">
+              <label class="filter-label">MAX PRICE</label>
+              <span class="price-val-indicator" id="priceRangeDisplay">₦3,000,000</span>
+            </div>
+            <input type="range" class="price-range-slider" id="priceRangeSlider" min="50000" max="3000000" step="50000" value="3000000" />
+            <div class="price-slider-extremes">
+              <span>₦50,000</span>
+              <span>₦3,000,000</span>
+            </div>
+          </div>
+
+          <!-- Rating Filter -->
+          <div class="filter-group">
+            <label class="filter-label">MINIMUM RATING</label>
+            <div class="rating-filter-options">
+              <label class="checkbox-container">
+                <input type="radio" name="ratingFilter" value="0" checked />
+                <span>All Ratings</span>
+              </label>
+              <label class="checkbox-container">
+                <input type="radio" name="ratingFilter" value="4.8" />
+                <span>4.8★ &amp; Above</span>
+              </label>
+              <label class="checkbox-container">
+                <input type="radio" name="ratingFilter" value="4.5" />
+                <span>4.5★ &amp; Above</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Stock & Sale Toggles -->
+          <div class="filter-group">
+            <label class="filter-label">AVAILABILITY &amp; OFFERS</label>
+            <div class="toggles-list">
+              <label class="checkbox-container">
+                <input type="checkbox" id="filterInStock" />
+                <span>In Stock Only</span>
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" id="filterOnSale" />
+                <span>Special Offers / Sale Only</span>
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Catalog Content -->
+        <section class="shop-main-content">
+          <!-- Top Bar: Results Count, Active Pills, and Sorting Dropdown -->
+          <div class="shop-top-bar">
+            <div class="results-summary">
+              <span class="shop-results-count" id="shopResultsCount">Showing 365 creations</span>
+              <div class="active-filter-pills" id="activeFilterPills"></div>
+            </div>
+
+            <div class="sort-wrapper">
+              <label for="catalogSortSelect">SORT BY:</label>
+              <select id="catalogSortSelect" class="sort-select">
+                <option value="featured">Featured Assortment</option>
+                <option value="new">New Arrivals</option>
+                <option value="bestseller">Best Sellers</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+                <option value="discount">Biggest Discount</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Products Grid -->
+          <div class="shop-grid" id="shopProductsGrid"></div>
+        </section>
+      </div>
+    </div><!-- /#shopViewContainer -->
+
+
+    <!-- ========================================================
+         VIEW 3: WISHLIST VIEW
+         ======================================================== -->
+    <div id="wishlistViewContainer" style="display: none;">
+      <div class="page-header-banner">
+        <span class="page-kicker">MAISON REGISTRY</span>
+        <h1 class="page-title">Saved Wishlist Creations</h1>
+        <p class="page-subtitle">Your private collection of saved pieces for future orders and concierge reservations.</p>
+      </div>
+      <div class="container-standard">
+        <div class="wishlist-empty-state" id="wishlistEmptyNotice" style="display: none;">
+          <h3>Your Wishlist is Empty</h3>
+          <p>You have not saved any creations yet. Explore our seasonal runway collections to save your favorite icons.</p>
+          <button class="btn-black-filled" data-route="shop">EXPLORE ALL CREATIONS</button>
+        </div>
+        <div class="products-grid" id="wishlistProductsGrid"></div>
+      </div>
+    </div><!-- /#wishlistViewContainer -->
+
+
+    <!-- ========================================================
+         VIEW 4: FULL SHOPPING CART PAGE
+         ======================================================== -->
+    <div id="cartViewContainer" style="display: none;">
+      <div class="page-header-banner">
+        <span class="page-kicker">MAISON SHOPPING BAG</span>
+        <h1 class="page-title">Your Order Selections</h1>
+      </div>
+
+      <div class="container-standard">
+        <!-- Empty Cart Notice -->
+        <div class="cart-empty-full" id="fullCartEmptyNotice" style="display: none;">
+          <h3>Your Shopping Bag is Currently Empty</h3>
+          <p>Discover our bespoke ready-to-wear, leather goods, and iconic creations.</p>
+          <button class="btn-black-filled" data-route="shop">DISCOVER THE COLLECTIONS</button>
+        </div>
+
+        <!-- Full Cart Content Wrapper -->
+        <div class="cart-page-grid" id="fullCartContentWrapper">
+          <div class="cart-items-table-wrap">
+            <table class="cart-table">
+              <thead>
+                <tr>
+                  <th>CREATION</th>
+                  <th>UNIT PRICE</th>
+                  <th>QUANTITY</th>
+                  <th>TOTAL</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="fullCartTableBody"></tbody>
+            </table>
+          </div>
+
+          <div class="cart-summary-sidebar">
+            <h3 class="summary-heading">ORDER SUMMARY</h3>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="fullCartSubtotal">₦0</span>
+            </div>
+            <div class="summary-row">
+              <span>Promotional Discount</span>
+              <span id="fullCartDiscount">₦0</span>
+            </div>
+            <div class="summary-row">
+              <span>White-Glove Delivery</span>
+              <span id="fullCartShipping">COMPLIMENTARY</span>
+            </div>
+            <hr class="summary-divider" />
+            <div class="summary-row total-row">
+              <span>Estimated Total (NGN)</span>
+              <span class="total-val" id="fullCartGrandTotal">₦0</span>
+            </div>
+
+            <!-- Promo Code Input -->
+            <div class="promo-box">
+              <div class="promo-input-row">
+                <input type="text" id="promoCodeInput" placeholder="Discount Code (e.g. CONFI10)" />
+                <button class="btn-promo-apply" id="applyPromoBtn">APPLY</button>
+              </div>
+              <div class="promo-hint">Use code <strong>CONFI10</strong> for 10% private welcome privilege.</div>
+            </div>
+
+            <button class="btn-gold-filled btn-checkout-main" id="proceedToCheckoutBtn">PROCEED TO SECURE CHECKOUT</button>
+            <div class="paystack-secure-badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="#C5A880" fill="none" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>Protected by Paystack Official Payment Gateway &bull; 256-Bit SSL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!-- /#cartViewContainer -->
+
+
+    <!-- ========================================================
+         VIEW 5: CHECKOUT PAGE
+         ======================================================== -->
+    <div id="checkoutViewContainer" style="display: none;">
+      <div class="page-header-banner">
+        <span class="page-kicker">FINALISATION DE LA COMMANDE</span>
+        <h1 class="page-title">Secure Checkout</h1>
+        <p class="page-subtitle">Complete your delivery address and authorize payment via Paystack.</p>
+      </div>
+
+      <div class="container-standard">
+        <div class="checkout-grid">
+          <!-- Checkout Form -->
+          <div class="checkout-form-col">
+            <h3 class="checkout-section-title">1. CLIENT &amp; DELIVERY INFORMATION</h3>
+            
+            <div class="form-row">
+              <div class="form-group full-width">
+                <label for="checkoutEmail">Email Address (for Paystack Receipt) *</label>
+                <input type="email" id="checkoutEmail" placeholder="client@confiparis.com" required />
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="checkoutFirstName">First Name *</label>
+                <input type="text" id="checkoutFirstName" placeholder="Camille" required />
+              </div>
+              <div class="form-group">
+                <label for="checkoutLastName">Last Name *</label>
+                <input type="text" id="checkoutLastName" placeholder="Dupont" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group full-width">
+                <label for="checkoutPhone">Phone Number *</label>
+                <input type="tel" id="checkoutPhone" placeholder="+234 802 345 6789" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group full-width">
+                <label for="checkoutAddress">Delivery Street Address *</label>
+                <input type="text" id="checkoutAddress" placeholder="15 Boulevard Haussmann, Victoria Island" required />
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label for="checkoutCity">City *</label>
+                <input type="text" id="checkoutCity" placeholder="Lagos" required />
+              </div>
+              <div class="form-group">
+                <label for="checkoutState">State *</label>
+                <input type="text" id="checkoutState" placeholder="Lagos State" required />
+              </div>
+            </div>
+
+            <h3 class="checkout-section-title" style="margin-top: 36px;">2. PAYMENT METHOD</h3>
+            <div class="payment-method-card active">
+              <div class="pm-radio-head">
+                <div class="pm-dot"></div>
+                <strong>Paystack Official Payment Gateway</strong>
+                <span class="pm-badge">RECOMMENDED</span>
+              </div>
+              <p class="pm-desc">
+                Pay securely using your Debit/Credit Card (Mastercard, Visa, Verve), Bank Transfer, or USSD via Paystack Inline.
+              </p>
+              <div class="pm-cards-icons">
+                <span class="card-pill">Mastercard</span>
+                <span class="card-pill">Visa</span>
+                <span class="card-pill">Verve</span>
+                <span class="card-pill">Bank Transfer</span>
+              </div>
+            </div>
+
+            <!-- Paystack Security Notice -->
+            <div class="checkout-security-notice">
+              <p>
+                <strong>Security Guarantee:</strong> Your card data is processed directly on Paystack's PCI-DSS Level 1 certified servers. Maison Confi never stores or receives raw card numbers.
+              </p>
+            </div>
+          </div>
+
+          <!-- Checkout Order Summary -->
+          <div class="checkout-summary-col">
+            <div class="checkout-summary-box">
+              <h3 class="summary-heading">YOUR SELECTIONS</h3>
+              <div class="checkout-items-list" id="checkoutSummaryItems"></div>
+              
+              <hr class="summary-divider" />
+              
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="checkoutSubtotal">₦0</span>
+              </div>
+              <div class="summary-row">
+                <span>Privilege Discount</span>
+                <span id="checkoutDiscount">₦0</span>
+              </div>
+              <div class="summary-row">
+                <span>White-Glove Delivery</span>
+                <span id="checkoutShipping">COMPLIMENTARY</span>
+              </div>
+
+              <hr class="summary-divider" />
+
+              <div class="summary-row total-row">
+                <span>Total Due (NGN)</span>
+                <span class="total-val" id="checkoutGrandTotal">₦0</span>
+              </div>
+
+              <button class="btn-gold-filled btn-paystack-action" id="triggerPaystackPaymentBtn">
+                AUTHORIZE PAYMENT &bull; PAYSTACK
+              </button>
+
+              <p class="paystack-terms-note">
+                By clicking "Authorize Payment", you will open the official Paystack checkout modal to securely complete your payment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!-- /#checkoutViewContainer -->
+
+
+    <!-- ========================================================
+         VIEW 6: CUSTOMER ACCOUNT DASHBOARD
+         ======================================================== -->
+    <div id="accountViewContainer" style="display: none;">
+      <div class="page-header-banner">
+        <span class="page-kicker">ESPACE CLIENT PRIVILÈGE</span>
+        <h1 class="page-title">Maison Client Account</h1>
+      </div>
+
+      <div class="container-standard">
+        <!-- Auth Required Notice (if not logged in) -->
+        <div class="account-auth-gate" id="accountAuthRequired" style="display: none;">
+          <h3>Please Sign In to Access Your Client Account</h3>
+          <p>Sign in to view your order history, manage your saved addresses, and access your private member privileges.</p>
+          <button class="btn-black-filled" id="openLoginFromGateBtn">SIGN IN / REGISTER</button>
+        </div>
+
+        <!-- Account Dashboard Wrapper -->
+        <div class="account-dashboard-wrap" id="accountDashboardWrap">
+          <!-- Top Welcome Banner -->
+          <div class="account-banner-card">
+            <div>
+              <span class="account-badge-tier" id="accountClientTier">Privilège Maison</span>
+              <h2 class="account-client-title" id="accountClientName">Camille Dupont</h2>
+              <span class="account-client-email" id="accountClientEmail">client@confiparis.com</span>
+            </div>
+            <button class="btn-logout-client" id="accountLogoutBtn">Sign Out</button>
+          </div>
+
+          <!-- Account Tabs Navigation -->
+          <div class="account-tabs-bar">
+            <button class="acc-tab-btn active" data-acc-tab="orders">Order History &amp; Tracking</button>
+            <button class="acc-tab-btn" data-acc-tab="addresses">Saved Addresses</button>
+            <button class="acc-tab-btn" data-acc-tab="profile">Profile &amp; Preferences</button>
+          </div>
+
+          <!-- Tab 1: Orders & Tracking -->
+          <div class="acc-tab-pane active" id="accPaneOrders">
+            <h3 class="acc-pane-heading">Your Order History</h3>
+            <div id="accountNoOrdersNotice" style="display: none;" class="cart-empty">
+              No orders placed yet. Explore the catalogue to place your first Maison order.
+            </div>
+            <div class="account-orders-list" id="accountOrdersList"></div>
+          </div>
+
+          <!-- Tab 2: Saved Addresses -->
+          <div class="acc-tab-pane" id="accPaneAddresses" style="display: none;">
+            <div class="header-split-row">
+              <h3 class="acc-pane-heading">Delivery Addresses</h3>
+              <button class="btn-outline-gold" id="addNewAddressBtn">+ Add New Address</button>
+            </div>
+            <div class="account-addresses-grid" id="accountAddressesList"></div>
+          </div>
+
+          <!-- Tab 3: Profile & Preferences -->
+          <div class="acc-tab-pane" id="accPaneProfile" style="display: none;">
+            <h3 class="acc-pane-heading">Personal Information &amp; Preferences</h3>
+            <form class="profile-edit-form" id="profileEditForm">
+              <div class="form-row two-col">
+                <div class="form-group">
+                  <label for="profFirstName">First Name</label>
+                  <input type="text" id="profFirstName" value="Camille" />
+                </div>
+                <div class="form-group">
+                  <label for="profLastName">Last Name</label>
+                  <input type="text" id="profLastName" value="Dupont" />
+                </div>
+              </div>
+              <div class="form-row two-col">
+                <div class="form-group">
+                  <label for="profPhone">Contact Phone</label>
+                  <input type="tel" id="profPhone" value="+234 802 345 6789" />
+                </div>
+                <div class="form-group">
+                  <label for="profEmail">Email (Read Only)</label>
+                  <input type="email" id="profEmail" value="client@confiparis.com" disabled />
+                </div>
+              </div>
+              <button type="submit" class="btn-black-filled" style="margin-top: 16px;">SAVE PROFILE CHANGES</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div><!-- /#accountViewContainer -->
+
+  </main>
+
+
+  <!-- ========================================================
+       MODAL 1: PRODUCT DETAILS MODAL (Dedicated High-End Page)
+       ======================================================== -->
+  <div class="product-modal-backdrop" id="productDetailModal">
+    <div class="product-modal-container">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Product Details">&times;</button>
+      
+      <div class="pdp-grid">
+        <!-- Left: Image Gallery & Zoom -->
+        <div class="pdp-gallery-col">
+          <div class="pdp-main-image-wrap" id="pdpMainImgWrap">
+            <img id="modalMainImage" src="" alt="Creation Main View" />
+            <div class="pdp-zoom-lens" id="pdpZoomLens"></div>
+          </div>
+          <div class="pdp-thumbnails-strip" id="modalThumbsContainer"></div>
+        </div>
+
+        <!-- Right: Details, Selectors, & Actions -->
+        <div class="pdp-info-col">
+          <div class="pdp-brand-cat">
+            <span class="pdp-brand" id="modalProductBrand">Maison Confi Paris</span>
+            <span class="pdp-sep">&bull;</span>
+            <span class="pdp-category" id="modalProductCategory">Women's Fashion</span>
+          </div>
+
+          <h1 class="pdp-title" id="modalProductTitle">Creation Title</h1>
+
+          <!-- Ratings & Reviews Count -->
+          <div class="pdp-rating-row">
+            <span class="pdp-stars" id="modalRatingStars">★★★★★</span>
+            <span class="pdp-rating-text" id="modalRatingVal">4.9 (42 verified reviews)</span>
+          </div>
+
+          <!-- Price & Discount -->
+          <div class="pdp-price-row">
+            <span class="pdp-price-current" id="modalCurrentPrice">₦0</span>
+            <span class="pdp-price-prev" id="modalPrevPrice">₦0</span>
+            <span class="pdp-discount-badge" id="modalDiscountBadge">-15%</span>
+          </div>
+
+          <!-- Color Swatches -->
+          <div class="pdp-options-section">
+            <div class="option-header-row">
+              <span class="option-label">COLOR: <strong id="modalSelectedColorName">Noir</strong></span>
+            </div>
+            <div class="color-swatches-row" id="modalColorSwatches"></div>
+          </div>
+
+          <!-- Size Selector & Interactive Size Guide Trigger -->
+          <div class="pdp-options-section">
+            <div class="option-header-row">
+              <span class="option-label">SIZE</span>
+              <button class="btn-size-guide-trigger" id="openSizeGuideBtn">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" fill="none" stroke-width="2">
+                  <path d="M2 12h20M12 2v20M7 7l10 10M17 7L7 17"></path>
+                </svg>
+                Size Guide &amp; Measurements
+              </button>
+            </div>
+            <div class="size-pills-row" id="modalSizesBox"></div>
+          </div>
+
+          <!-- Quantity Selector & Atelier Stock -->
+          <div class="pdp-qty-stock-row">
+            <div class="pdp-qty-picker">
+              <button class="qty-btn" id="modalQtyDecr">-</button>
+              <input type="number" id="modalQuantityInput" value="1" min="1" max="10" readonly />
+              <button class="qty-btn" id="modalQtyIncr">+</button>
+            </div>
+            <div class="pdp-stock-status">
+              <span class="stock-dot"></span>
+              <span id="modalStockCount">7 units in Paris Atelier</span>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="pdp-actions-row">
+            <button class="btn-black-filled pdp-btn-bag" id="modalAddToBagBtn">ADD TO SHOPPING BAG</button>
+            <button class="btn-gold-filled pdp-btn-buy" id="modalBuyNowBtn">BUY NOW &bull; PAYSTACK</button>
+          </div>
+
+          <!-- Secondary Actions (Wishlist & Share) -->
+          <div class="pdp-secondary-actions">
+            <button class="btn-sec-action" id="modalWishlistBtn">
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+              <span>Add to Wishlist</span>
+            </button>
+            <button class="btn-sec-action" id="modalShareBtn">
+              <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+              <span>Share Creation</span>
+            </button>
+          </div>
+
+          <!-- Accordion Tabs (Description, Specifications, Material & Care, Delivery) -->
+          <div class="pdp-accordions">
+            <details class="pdp-accordion-item" open>
+              <summary class="pdp-accordion-title">Description &amp; Editorial</summary>
+              <div class="pdp-accordion-body">
+                <p id="modalProductDesc"></p>
+                <div class="pdp-model-fit-box">
+                  <p><strong>Fit:</strong> <span id="modalFitInfo">True to European sizing.</span></p>
+                  <p><strong>Model:</strong> <span id="modalModelInfo">Model is 179cm wearing Medium.</span></p>
+                </div>
+              </div>
+            </details>
+
+            <details class="pdp-accordion-item">
+              <summary class="pdp-accordion-title">Detailed Specifications</summary>
+              <div class="pdp-accordion-body">
+                <ul class="pdp-specs-list" id="modalSpecsList"></ul>
+              </div>
+            </details>
+
+            <details class="pdp-accordion-item">
+              <summary class="pdp-accordion-title">Material &amp; Care Instructions</summary>
+              <div class="pdp-accordion-body">
+                <p><strong>Material:</strong> <span id="modalMaterial"></span></p>
+                <p><strong>Care:</strong> <span id="modalCare"></span></p>
+              </div>
+            </details>
+
+            <details class="pdp-accordion-item">
+              <summary class="pdp-accordion-title">Complimentary Delivery &amp; Returns</summary>
+              <div class="pdp-accordion-body">
+                <p>Complimentary insured white-glove transit within 24-48 hours. 30-day concierge exchange and return policy.</p>
+              </div>
+            </details>
+          </div>
+
+          <!-- Customer Reviews Section -->
+          <div class="pdp-reviews-box">
+            <h3 class="reviews-box-title">Client Reviews &amp; Testimonials</h3>
+            <div class="reviews-list-container" id="modalReviewsContainer"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Creations Carousel -->
+      <div class="pdp-related-section">
+        <h3 class="related-section-title">You May Also Admire</h3>
+        <div class="products-grid" id="modalRelatedProductsGrid"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       MODAL 2: INTERACTIVE SIZE GUIDE MODAL
+       ======================================================== -->
+  <div class="modal-backdrop-generic" id="sizeGuideModal">
+    <div class="modal-box-generic size-guide-box">
+      <div class="modal-generic-header">
+        <h3>PARISIAN ATELIER SIZE MATRIX</h3>
+        <button class="modal-generic-close" id="sizeGuideCloseBtn">&times;</button>
+      </div>
+      <div class="size-guide-body">
+        <p class="size-guide-intro">
+          All Maison Confi creations are cut in standard French &amp; Italian haute tailoring metrics. Please use this chart for exact measurements in centimeters and international conversions.
+        </p>
+
+        <!-- Clothing Chart -->
+        <h4 class="sg-table-heading">Women &amp; Men Haute Clothing</h4>
+        <table class="sg-table">
+          <thead>
+            <tr>
+              <th>SIZE</th>
+              <th>FR/EU</th>
+              <th>UK</th>
+              <th>US</th>
+              <th>CHEST (CM)</th>
+              <th>WAIST (CM)</th>
+              <th>HIPS (CM)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>XS</td><td>34</td><td>6</td><td>2</td><td>80-84</td><td>60-64</td><td>86-90</td></tr>
+            <tr><td>S</td><td>36</td><td>8</td><td>4</td><td>85-89</td><td>65-69</td><td>91-95</td></tr>
+            <tr><td>M</td><td>38</td><td>10</td><td>6</td><td>90-94</td><td>70-74</td><td>96-100</td></tr>
+            <tr><td>L</td><td>40</td><td>12</td><td>8</td><td>95-99</td><td>75-79</td><td>101-105</td></tr>
+            <tr><td>XL</td><td>42</td><td>14</td><td>10</td><td>100-105</td><td>80-85</td><td>106-111</td></tr>
+          </tbody>
+        </table>
+
+        <!-- Footwear Chart -->
+        <h4 class="sg-table-heading" style="margin-top: 24px;">Footwear &amp; Shoes Matrix</h4>
+        <table class="sg-table">
+          <thead>
+            <tr>
+              <th>EU</th>
+              <th>UK</th>
+              <th>US MEN</th>
+              <th>US WOMEN</th>
+              <th>FOOT LENGTH (CM)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>38</td><td>5</td><td>5.5</td><td>7</td><td>24.0</td></tr>
+            <tr><td>39</td><td>6</td><td>6.5</td><td>8</td><td>24.7</td></tr>
+            <tr><td>40</td><td>6.5</td><td>7.5</td><td>9</td><td>25.4</td></tr>
+            <tr><td>41</td><td>7.5</td><td>8.5</td><td>10</td><td>26.0</td></tr>
+            <tr><td>42</td><td>8</td><td>9</td><td>10.5</td><td>26.7</td></tr>
+            <tr><td>43</td><td>9</td><td>10</td><td>11.5</td><td>27.3</td></tr>
+            <tr><td>44</td><td>9.5</td><td>10.5</td><td>12</td><td>28.0</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       MODAL 3: CUSTOMER AUTHENTICATION MODAL (Login / Register)
+       ======================================================== -->
+  <div class="modal-backdrop-generic" id="authModal">
+    <div class="modal-box-generic auth-modal-box">
+      <div class="modal-generic-header">
+        <span class="brand-sub">CONFI COLLECTION PARIS</span>
+        <button class="modal-generic-close" id="authModalCloseBtn">&times;</button>
+      </div>
+
+      <!-- Auth Tab Switches -->
+      <div class="auth-tabs">
+        <button class="auth-tab-btn active" id="authTabLoginBtn">Sign In</button>
+        <button class="auth-tab-btn" id="authTabRegisterBtn">Create Account</button>
+      </div>
+
+      <!-- Login Form Pane -->
+      <div class="auth-pane active" id="authLoginPane">
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" placeholder="client@confiparis.com" required />
+          </div>
+          <div class="form-group password-group">
+            <label for="loginPassword">Password</label>
+            <div class="pwd-input-wrap">
+              <input type="password" id="loginPassword" placeholder="••••••••" required />
+              <button type="button" class="pwd-toggle-btn" data-target="loginPassword">SHOW</button>
+            </div>
+          </div>
+          <div class="auth-meta-row">
+            <label class="checkbox-container">
+              <input type="checkbox" id="rememberMeCheckbox" checked />
+              <span>Remember me</span>
+            </label>
+            <button type="button" class="btn-text-muted" id="forgotPasswordLink">Forgot Password?</button>
+          </div>
+          <div class="auth-error-msg" id="loginErrorMsg"></div>
+          <button type="submit" class="btn-black-filled btn-full" id="submitLoginBtn">SIGN IN TO MAISON</button>
+          
+          <div class="demo-credentials-box">
+            <strong>Demonstration Client Account:</strong><br />
+            Email: <code>client@confiparis.com</code> &bull; Password: <code>Password123!</code>
+          </div>
+        </form>
+      </div>
+
+      <!-- Register Form Pane -->
+      <div class="auth-pane" id="authRegisterPane" style="display: none;">
+        <form id="registerForm" novalidate>
+          <div class="form-row two-col">
+            <div class="form-group">
+              <label for="regFirstName">First Name</label>
+              <input type="text" id="regFirstName" required />
+            </div>
+            <div class="form-group">
+              <label for="regLastName">Last Name</label>
+              <input type="text" id="regLastName" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email Address</label>
+            <input type="email" id="regEmail" required />
+          </div>
+          <div class="form-group password-group">
+            <label for="regPassword">Password (Min. 6 chars)</label>
+            <div class="pwd-input-wrap">
+              <input type="password" id="regPassword" required />
+              <button type="button" class="pwd-toggle-btn" data-target="regPassword">SHOW</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="regPhone">Phone Number</label>
+            <input type="tel" id="regPhone" placeholder="+234 800 000 0000" />
+          </div>
+          <label class="checkbox-container" style="margin-bottom: 16px;">
+            <input type="checkbox" id="regNewsletter" checked />
+            <span>Receive invitations to private runway previews &amp; releases</span>
+          </label>
+          <div class="auth-error-msg" id="registerErrorMsg"></div>
+          <button type="submit" class="btn-black-filled btn-full" id="submitRegisterBtn">CREATE MAISON ACCOUNT</button>
+        </form>
+      </div>
+
+      <!-- Forgot Password Pane -->
+      <div class="auth-pane" id="authForgotPane" style="display: none;">
+        <h4 style="margin-bottom: 8px; font-family: var(--font-serif);">Password Recovery</h4>
+        <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 16px;">
+          Enter your registered email address and our security concierge will dispatch a reset link.
+        </p>
+        <form id="forgotForm">
+          <div class="form-group">
+            <label for="forgotEmail">Email Address</label>
+            <input type="email" id="forgotEmail" required />
+          </div>
+          <button type="submit" class="btn-black-filled btn-full">SEND RESET INSTRUCTIONS</button>
+          <button type="button" class="btn-text-link" id="backToLoginBtn" style="margin-top: 14px; display: block; width: 100%; text-align: center;">Back to Sign In</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       MODAL 4: ORDER CONFIRMATION & RECEIPT MODAL
+       ======================================================== -->
+  <div class="modal-backdrop-generic" id="orderConfirmationModal">
+    <div class="modal-box-generic conf-modal-box">
+      <div class="conf-seal-icon">
+        <svg viewBox="0 0 24 24" width="44" height="44" stroke="#C5A880" fill="none" stroke-width="1.5">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+      </div>
+      <span class="conf-kicker">COMMANDE CONFIRMÉE &bull; MAISON CONFI</span>
+      <h2 class="conf-heading">Thank You for Your Order</h2>
+      <p class="conf-sub">
+        Your payment has been successfully authorized via Paystack. Our master artisans in Paris are preparing your bespoke presentation box.
+      </p>
+
+      <div class="conf-receipt-box">
+        <div class="conf-receipt-row">
+          <span>Order Number:</span>
+          <strong id="confOrderNumber">CF-ORD-2024-0000</strong>
+        </div>
+        <div class="conf-receipt-row">
+          <span>Paystack Reference:</span>
+          <code id="confPaymentRef">CONFI_17000000_X</code>
+        </div>
+        <div class="conf-receipt-row">
+          <span>Courier Tracking:</span>
+          <strong id="confTrackingNumber">CF-EXP-000000-NG</strong>
+        </div>
+        <div class="conf-receipt-row">
+          <span>Client Confirmation Email:</span>
+          <span id="confCustomerEmail">client@confiparis.com</span>
+        </div>
+        <div class="conf-receipt-row">
+          <span>Total Paid (NGN):</span>
+          <strong id="confOrderTotal" style="color: var(--gold-dark); font-size: 1.1rem;">₦0</strong>
+        </div>
+
+        <hr class="summary-divider" />
+        <div class="conf-items-heading">ITEMS INCLUDED:</div>
+        <div class="conf-items-list" id="confOrderItemsList"></div>
+      </div>
+
+      <div class="conf-actions">
+        <button class="btn-black-filled" id="confViewDashboardBtn">VIEW IN CLIENT DASHBOARD</button>
+        <button class="btn-white-outline" id="confContinueShoppingBtn">CONTINUE BROWSING</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       MODAL 5: LIVE ORDER TRACKING MODAL
+       ======================================================== -->
+  <div class="modal-backdrop-generic" id="trackingModal">
+    <div class="modal-box-generic tracking-modal-box">
+      <div class="modal-generic-header">
+        <h3 id="trackOrderTitle">Order Live Tracking</h3>
+        <button class="modal-generic-close" id="trackingModalCloseBtn">&times;</button>
+      </div>
+      <div class="tracking-meta-head">
+        <div>
+          <span class="t-label">Courier:</span>
+          <strong id="trackCarrier">DHL Express Diplomatic</strong>
+        </div>
+        <div>
+          <span class="t-label">Tracking No:</span>
+          <strong id="trackNumber">CF-EXP-000000-NG</strong>
+        </div>
+        <div>
+          <span class="t-label">Status:</span>
+          <span class="ord-badge status-in-transit" id="trackStatus">In Transit</span>
+        </div>
+      </div>
+      <ul class="tracking-timeline" id="trackTimelineList"></ul>
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       SLIDE-OUT SHOPPING BAG DRAWER
+       ======================================================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">YOUR SHOPPING BAG (<span id="drawerCount">0</span>)</h3>
+      <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close Shopping Bag">&times;</button>
+    </div>
+    <div class="cart-drawer-body" id="cartItemsContainer">
+      <div class="cart-empty">Your Maison shopping bag is currently empty.</div>
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal-row">
+        <span>White-Glove Delivery</span>
+        <span>COMPLIMENTARY</span>
+      </div>
+      <div class="cart-subtotal-row total-row">
+        <span>Estimated Total</span>
+        <span class="cart-subtotal-val" id="cartSubtotal">₦0</span>
+      </div>
+      <button class="checkout-btn" id="drawerCheckoutBtn">PROCEED TO CHECKOUT</button>
+      <button class="btn-view-full-cart" id="drawerViewFullCartBtn">VIEW FULL BAG</button>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-dot"></span>
+    <span id="toastMessage">Action completed</span>
+  </div>
+
+
+  <!-- P. PROFESSIONAL FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <!-- Col 1: Brand & Heritage -->
+      <div class="footer-col">
+        <div class="footer-brand">
+          CONFI COLLECTION
+          <span>PARIS</span>
+        </div>
+        <p class="footer-about">
+          Since 1854, CONFI COLLECTION PARIS has defined international fashion, artisanal leather goods, bespoke tailoring, and haute horlogerie.
+        </p>
+        <div class="footer-location">
+          <span>📍 Flagship: 10 Place Vendôme, Paris &bull; Confi Lounge, Lagos</span>
+        </div>
+        <div class="footer-paystack-info">
+          <span>Official Payment Partner: <strong>Paystack Gateway</strong></span>
+          <div class="footer-cards-row">
+            <span class="card-pill">Mastercard</span>
+            <span class="card-pill">Visa</span>
+            <span class="card-pill">Verve</span>
+            <span class="card-pill">Paystack</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Col 2: Client Services -->
+      <div class="footer-col">
+        <h4 class="footer-heading">CLIENT SERVICES</h4>
+        <ul class="footer-links">
+          <li><a href="#services">The Art of Gifting</a></li>
+          <li><a href="#services">Book a Store Appointment</a></li>
+          <li><a href="#services">Care &amp; Repair Services</a></li>
+          <li><a href="#account" data-route="account">Track Your Order</a></li>
+          <li><a href="#services">Complimentary Returns</a></li>
+          <li><a href="#shop" data-route="shop">Size Guide &amp; Tailoring</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Maison Universes -->
+      <div class="footer-col">
+        <h4 class="footer-heading">FASHION CATEGORIES</h4>
+        <ul class="footer-links">
+          <li><a href="#shop" data-filter-cat="Women's Fashion">Women's Fashion (53)</a></li>
+          <li><a href="#shop" data-filter-cat="Men's Fashion">Men's Fashion (52)</a></li>
+          <li><a href="#shop" data-filter-cat="Shoes &amp; Footwear">Shoes &amp; Footwear (52)</a></li>
+          <li><a href="#shop" data-filter-cat="Bags &amp; Luggage">Bags &amp; Luggage (52)</a></li>
+          <li><a href="#shop" data-filter-cat="Watches &amp; Jewellery">Watches &amp; Jewellery (52)</a></li>
+          <li><a href="#shop" data-filter-cat="Fashion Accessories">Fashion Accessories (52)</a></li>
+          <li><a href="#shop" data-filter-cat="Beauty &amp; Personal Accessories">Beauty &amp; Accessories (52)</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: About Maison -->
+      <div class="footer-col">
+        <h4 class="footer-heading">ABOUT CONFI COLLECTION</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Maison Heritage Since 1854</a></li>
+          <li><a href="#universes">Artisanal Workshops</a></li>
+          <li><a href="#universes">Sustainability &amp; Ethical Sourcing</a></li>
+          <li><a href="#services">Private Concierge Appointments</a></li>
+          <li><a href="#hero">Terms of Service &amp; Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2025 CONFI COLLECTION PARIS MALLETIER. All rights reserved.</span>
+      <span>PARIS &bull; LAGOS &bull; LONDON &bull; NEW YORK &bull; TOKYO &bull; MILAN</span>
+    </div>
+  </footer>
+
+  <!-- Application Architecture & Services Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/payment-service.js"></script>
+  <script src="js/auth-service.js"></script>
+  <script src="js/order-service.js"></script>
+  <script src="js/app.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
